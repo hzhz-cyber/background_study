@@ -1,0 +1,41 @@
+@import url("reset.css");
+.search{
+    padding: 10px 25px;
+    background: url("../images/images/magnifying-glass-solid.png") no-repeat left center;
+    background-size: 20px;
+}
+.book{
+    padding: 10px 25px;
+    background: url("../images/images/book-icon.png") no-repeat left center;
+    background-size: 20px;
+}
+.product{
+    position: relative;
+    width: 250px;
+    height: 250px;
+    border: 1px solid #888;
+    background: url(../images/images/shose-removebg-preview\ 1.png) no-repeat center;
+    background-size: 200px;
+    background-origin: content-box;
+    padding: 20px;
+}
+.product h3{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+.product2{
+    position: relative;
+    width: 250px;
+    height: 250px;
+    border: 1px solid #888;
+    background: url(../images/images/아디다스삼바.jfif) no-repeat center;
+    background-size: 200px;
+    background-origin: content-box;
+    padding: 20px;
+}
+.product2 h3{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
